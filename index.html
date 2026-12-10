@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23e67acd'/%3E%3C/svg%3E" />
+    <title>nono's journal book</title>
+  </head>
+  <body data-mode="turn">
+    <canvas id="scene"></canvas>
+
+    <header>
+      <h1>nono’s journal book</h1>
+      <p id="hint" aria-live="polite"></p>
+      <div id="tools" role="toolbar" aria-label="selected scrap" hidden>
+        <button data-tool="rotate-left">↺ rotate</button>
+        <button data-tool="rotate-right">rotate ↻</button>
+        <button data-tool="smaller">smaller</button>
+        <button data-tool="larger">larger</button>
+        <button data-tool="forward">forward</button>
+        <button data-tool="backward">backward</button>
+        <button data-tool="remove">remove</button>
+      </div>
+    </header>
+
+    <footer>
+      <div id="palette">
+        <nav id="cats" aria-label="scrap categories"></nav>
+        <div id="strip"></div>
+      </div>
+      <nav id="bar" aria-label="view">
+        <span class="group">
+          <button data-mode="turn">turn</button>
+          <button data-mode="stick">stick</button>
+          <button data-mode="orbit">orbit</button>
+        </span>
+        <span class="group">
+          <button data-act="out" aria-label="zoom out">−</button>
+          <button data-act="in" aria-label="zoom in">+</button>
+        </span>
+        <span class="group">
+          <button data-act="front">front</button>
+          <button data-act="close">close</button>
+        </span>
+      </nav>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
